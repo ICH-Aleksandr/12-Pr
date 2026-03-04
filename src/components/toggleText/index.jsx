@@ -25,6 +25,22 @@ function ToggleText() {
     setDuration(value);
   };
 
-  return <div></div>;
+  return (
+    <div>
+      <h1>Скрытие и отображение текста с анимацией</h1>
+
+      <div>
+        <button onClick={toggleVisibility}>
+          {isVisible ? "Скрыть текст" : "Показать текст"}
+        </button>
+
+        <input type="number" value={duration} onChange={handleDurationChange} />
+      </div>
+
+      <p ref={textRef} className={styles.text}>
+        Это скрываемый текст. Нажмите кнопку, чтобы скрыть или показать его.
+      </p>
+    </div>
+  );
 }
 export default ToggleText;
