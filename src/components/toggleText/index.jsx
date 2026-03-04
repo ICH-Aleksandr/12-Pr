@@ -26,10 +26,10 @@ function ToggleText() {
   };
 
   return (
-    <div>
+    <div className={styles.container}>
       <h1>Скрытие и отображение текста с анимацией</h1>
 
-      <div>
+      <div className={styles.controls}>
         <button onClick={toggleVisibility}>
           {isVisible ? "Скрыть текст" : "Показать текст"}
         </button>
